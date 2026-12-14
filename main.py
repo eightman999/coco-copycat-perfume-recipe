@@ -1,6 +1,6 @@
 import os
 
-LINE = "Mix 30ml perfumer's alcohol, 6 drops Sicilian orange, 4 bergamot, 4 May rose, 3 jasmine, 2 lychee, 3 patchouli, 2 vetiver, 4 vanilla, 3 white musk; rest 2 weeks, shake, spray."
+LINE = "Inspired-by Coco Mademoiselle, homemade: to 30ml perfumer's alcohol add 6 drops Sicilian orange and 4 bergamot (top), 4 May rose, 3 jasmine and 2 lychee (heart), then 3 patchouli, 2 vetiver, 4 vanilla and 3 white musk (base); macerate 14 days in the dark, filter, and spray on pulse points - bright citrus first, roses second, warm vanilla patchouli all evening."
 
 
 def main():
